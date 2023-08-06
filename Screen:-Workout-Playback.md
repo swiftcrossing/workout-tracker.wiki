@@ -1,0 +1,11 @@
+# Display
+- [ ] Set X of X display
+- [ ] Set title display
+- [ ] Next up exercise with duration display
+- [ ] Current exercise display
+- [ ] Remaining duration count down display
+- [ ] Exercise description display
+- [ ] Stop/Close button
+- [ ] Back button
+- [ ] Forward button
+- [ ] Play/pause toggle button
